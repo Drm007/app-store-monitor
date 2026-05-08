@@ -1,0 +1,81 @@
+# 监控的App列表
+# 添加你想要监控的iOS/macOS应用
+# 支持通过App ID添加
+
+apps:
+  # ===== 笔记/效率应用 =====
+  # GoodNotes - 知名笔记应用
+  - id: "1444383602"
+    name: "GoodNotes"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # Notability - 笔记应用
+  - id: "1497639846"
+    name: "Notability"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # Things 3 - 任务管理
+  - id: "904237659"
+    name: "Things 3"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # ===== PDF/文档工具 =====
+  # PDF Expert - PDF阅读器
+  - id: "1584746091"
+    name: "PDF Expert"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # ===== 图像/设计工具 =====
+  # Pixelmator Pro - 图片编辑
+  - id: "1249580091"
+    name: "Pixelmator Pro"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # Affinity Photo - 专业图片编辑
+  - id: "824183456"
+    name: "Affinity Photo"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # ===== 写作工具 =====
+  # Ulysses - 写作应用
+  - id: "1225570693"
+    name: "Ulysses"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # ===== 日历/日程 =====
+  # Fantastical - 日历应用
+  - id: "718894830"
+    name: "Fantastical"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # ===== 开发工具 =====
+  # Textastic - 代码编辑器
+  - id: "1477371445"
+    name: "Textastic"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free
+
+  # ===== 游戏 =====
+  # 阿尔托的奥德赛 - 禅意游戏
+  - id: "1478545194"
+    name: "阿尔托的奥德赛"
+    notify_on:
+      - price_drop
+      - in_app_purchase_free

@@ -1,0 +1,17 @@
+# 企业微信Webhook配置
+wecom:
+  webhook_url: "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_WEBHOOK_KEY"
+  enabled: true
+
+# 监控配置
+monitor:
+  # GitHub Actions cron表达式，默认每6小时检查一次
+  schedule: "0 */6 * * *"
+  # 价格检查的时区
+  timezone: "America/New_York"
+
+# 存储配置
+storage:
+  # 使用GitHub Actions的artifacts或Gist存储历史价格
+  type: "file"  # file | gists
+  price_history_file: "price_history.json"
